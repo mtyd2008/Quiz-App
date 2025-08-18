@@ -1,0 +1,42 @@
+export const data = [
+    {
+        question:'1.Which device is required for the Internet connection?',
+        option1:'Modem',
+        option2:'Router',
+        option3:'LAN Cable',
+        option4:'Pen Drive',
+        ans:1,
+    },
+    {
+        question:'2.Which continent has the highest number of countries?',
+        option1:'Asia',
+        option2:'North America',
+        option3:'Africa',
+        option4:'Europe',
+        ans:3,
+    },
+    {
+        question:'3.Junk e-mail is also called?',
+        option1:'Fake',
+        option2:'Spam',
+        option3:'Archived',
+        option4:'Bin',
+        ans:2,
+    },
+    {
+        question:'4.Which device is required for the Internet connection?',
+        option1:'Modem',
+        option2:'Router',
+        option3:'LAN Cable',
+        option4:'Pen Drive',
+        ans:1,
+    },
+    {
+        question:'5.Which device is required for the Internet connection?',
+        option1:'Modem',
+        option2:'Router',
+        option3:'LAN Cable',
+        option4:'Pen Drive',
+        ans:1,
+    },
+]
